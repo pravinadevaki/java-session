@@ -1,0 +1,10 @@
+class Solution {
+    public int kItemsWithMaximumSum(int numOnes, int numZeros, int numNegOnes, int k) {
+        int picones=Math.min(k,numOnes);
+        int rem=k-picones;
+        int piczero=Math.min(rem,numZeros);
+        rem-=piczero;
+        int picnegones=rem;
+        return picones*1+piczero*0+picnegones*(-1);
+    }
+}
