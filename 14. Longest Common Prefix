@@ -1,0 +1,7 @@
+class Solution {
+    public String longestCommonPrefix(String[] strs) {
+        String str = strs.length == 0 ? "" : strs[0];
+        for (String s : strs) while (!s.startsWith(str)) str = str.substring(0, str.length() - 1);
+        return str;
+    }
+}
